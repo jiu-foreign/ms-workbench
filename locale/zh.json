@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "title": "MS 计算工作台（方案优先）",
+    "description": "给 CIF/XSD + 一句意图，先出可核对的建模/CASTEP 方案（步骤、超胞与浓度、替位点、参数、风险、待确认问题），确认后生成可在 Materials Studio 2023 直接运行的 Perl；保留只读看板与结果科学性审计。"
+  },
+  "tool": {
+    "structure": "解析 CIF/XSD：晶胞、化学式、密度、可替代元素与位点分类",
+    "plan": "出计算方案（先核对，后生成脚本）",
+    "script": "确认方案后生成 MaterialsScript Perl",
+    "plan_list": "列出已保存方案",
+    "status": "查看工作台当前快照（含科学性摘要）",
+    "read": "查看 ms_jobs 内单个文本文件",
+    "science": "审计计算结果在物理上是否可用"
+  }
+}

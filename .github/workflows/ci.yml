@@ -1,0 +1,27 @@
+name: test
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  node:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: Syntax check
+        run: |
+          node --check index.js
+          node --check structure.js
+          node --check design.js
+          node --check perl.js
+          node --check plans.js
+          node --check research.js
+
+      - name: End-to-end harness
+        run: node test/harness.mjs examples/SrTiO3_4x4x1.cif

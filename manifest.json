@@ -1,0 +1,254 @@
+{
+    "tool":  "gpack",
+    "version":  "1.0.0",
+    "generatedAt":  "2026-12-06 12:02:02",
+    "timezone":  "Asia/Shanghai",
+    "query":  "D:\\AI\\工作区\\_stage_ms_workbench\\ms-workbench",
+    "packageName":  "ms-workbench",
+    "sourceRoot":  "D:\\AI\\工作区\\_stage_ms_workbench\\ms-workbench",
+    "outputDir":  "D:\\GitHub\\ms-workbench",
+    "hashAlgorithm":  "SHA-256",
+    "stats":  {
+                  "fileCount":  38,
+                  "totalBytes":  288129
+              },
+    "artifacts":  {
+                      "zip":  {
+                                  "name":  "ms-workbench-20261206-120202.zip",
+                                  "bytes":  122366,
+                                  "sha256":  "12cb3ed9ec598ceed0506ac30eed9b93286a4ade327fdbcc642d47ac358ee278"
+                              },
+                      "tree":  "文件树.md",
+                      "sums":  "SHA256SUMS.txt"
+                  },
+    "files":  [
+                  {
+                      "path":  "payload/.github/workflows/ci.yml",
+                      "bytes":  571,
+                      "sha256":  "bdb08655b849dd46e7b8231c9938d5a605d9f0c7004ccc72a9255f85a5d7550c",
+                      "mtime":  "2026-12-01 22:15:54"
+                  },
+                  {
+                      "path":  "payload/.gitignore",
+                      "bytes":  283,
+                      "sha256":  "ec0a1a85b4a0cae58f51fc8ceaf5b025005dc84eee4b74aedb024a7dbba8fbf3",
+                      "mtime":  "2026-12-01 21:48:58"
+                  },
+                  {
+                      "path":  "payload/CHANGELOG.md",
+                      "bytes":  2747,
+                      "sha256":  "068728086f2175f41b4dcc39c2ba3f9c51a7defee230eaedaa674648b60e65f4",
+                      "mtime":  "2026-12-06 12:01:53"
+                  },
+                  {
+                      "path":  "payload/CONTRIBUTING.md",
+                      "bytes":  1904,
+                      "sha256":  "1be72ca036086bcd3a472f2b1f2a847e37a10204d4a7b575271480a1515cd98f",
+                      "mtime":  "2026-12-01 22:15:54"
+                  },
+                  {
+                      "path":  "payload/cordis.patch.yml",
+                      "bytes":  421,
+                      "sha256":  "7eecaf053354ac0ba8cfd057bd339aaa5d14a9e9c8e0412c52049452aafd48eb",
+                      "mtime":  "2026-12-01 21:45:42"
+                  },
+                  {
+                      "path":  "payload/design.js",
+                      "bytes":  39817,
+                      "sha256":  "e3997664a4086c74b6b027846ebb125c70cb5995a26d0476340e8e020bfd9820",
+                      "mtime":  "2026-12-01 20:54:10"
+                  },
+                  {
+                      "path":  "payload/docs/ARCHITECTURE.md",
+                      "bytes":  5874,
+                      "sha256":  "fa864410f93fd01d4dcbeb0cef182649d7c7b93c3ec4257f24ce9f1a21da4106",
+                      "mtime":  "2026-12-01 22:13:12"
+                  },
+                  {
+                      "path":  "payload/docs/DETAIL.md",
+                      "bytes":  7276,
+                      "sha256":  "d118d0042e5fc3145a680db3830f98a2ebdfee4dba41bf22bbaf1cfdb278f3d3",
+                      "mtime":  "2026-12-01 22:13:12"
+                  },
+                  {
+                      "path":  "payload/docs/FAQ.md",
+                      "bytes":  4071,
+                      "sha256":  "d27b20f350af215cf96b61fe0552936fa432dec70e10c6652c1a32ec537d10e5",
+                      "mtime":  "2026-12-01 22:15:54"
+                  },
+                  {
+                      "path":  "payload/docs/INSTALL.md",
+                      "bytes":  5421,
+                      "sha256":  "6a230755e6f61b4b93d58765710b9de3f4644f9ba2a189234f5157558fb9009a",
+                      "mtime":  "2026-12-01 22:15:54"
+                  },
+                  {
+                      "path":  "payload/docs/LIMITATIONS.md",
+                      "bytes":  4823,
+                      "sha256":  "aa18937968674b82d3f66ce63421fbf6b2c72c72b8f2b8949f5876f591fe4e30",
+                      "mtime":  "2026-12-01 21:50:04"
+                  },
+                  {
+                      "path":  "payload/docs/README.md",
+                      "bytes":  1304,
+                      "sha256":  "e7195b95ad896e678aad483e252a9ee5937c3a3e8b32d85130c670b78195e237",
+                      "mtime":  "2026-12-06 12:01:42"
+                  },
+                  {
+                      "path":  "payload/docs/TOOLS.md",
+                      "bytes":  5398,
+                      "sha256":  "617ab5348df7b01f1c6c511f15c1057bdd78b8b0393b8a4af6840bc7fbdd50da",
+                      "mtime":  "2026-12-01 22:13:12"
+                  },
+                  {
+                      "path":  "payload/docs/USAGE.md",
+                      "bytes":  8296,
+                      "sha256":  "15502cd565e4ae4a4f19ca4465b127f96fd94c2d0085c97cecbdd4b8e9269f29",
+                      "mtime":  "2026-12-01 22:15:28"
+                  },
+                  {
+                      "path":  "payload/evidence.js",
+                      "bytes":  17277,
+                      "sha256":  "8e15bcece27a3ead821eac511c36357a625ea0c5b2db4891a74d848ec3ce7ff8",
+                      "mtime":  "2026-11-23 12:46:48"
+                  },
+                  {
+                      "path":  "payload/examples/README.md",
+                      "bytes":  808,
+                      "sha256":  "9039b2bcd1414f79fdef3d8cdb1ee10edc3ff8eefcc6cf6def6e349ff7a4fa7e",
+                      "mtime":  "2026-12-01 22:15:28"
+                  },
+                  {
+                      "path":  "payload/examples/Si_diamond.cif",
+                      "bytes":  674,
+                      "sha256":  "3a938233d53b4a0d1917cff1b2c120ee1dc36aaf7470b11c6d9409989bd81f4d",
+                      "mtime":  "2026-11-14 20:00:44"
+                  },
+                  {
+                      "path":  "payload/examples/SrTiO3.cif",
+                      "bytes":  542,
+                      "sha256":  "522d1768515ff2b8cc37276b3e48eac175a3e59e4ea73ba1e1d1b945ff41f3c4",
+                      "mtime":  "2026-12-01 22:12:10"
+                  },
+                  {
+                      "path":  "payload/examples/SrTiO3_4x4x1.cif",
+                      "bytes":  3473,
+                      "sha256":  "d5c4aecc2cfdea0dfbd333252bd982dbda3406c90107bae5c1c5ba6416cb64d0",
+                      "mtime":  "2026-12-01 22:14:34"
+                  },
+                  {
+                      "path":  "payload/FILE-TREE.md",
+                      "bytes":  5193,
+                      "sha256":  "7eca6ff6a5870211488ca633e1f480f2db9176f3e8453c53e690f9433389bdd1",
+                      "mtime":  "2026-12-06 12:01:42"
+                  },
+                  {
+                      "path":  "payload/icon.svg",
+                      "bytes":  416,
+                      "sha256":  "667e6fb3c36aa548c4fd42c5b371fed45986381658ed004957219f76bc754219",
+                      "mtime":  "2026-11-14 18:07:26"
+                  },
+                  {
+                      "path":  "payload/index.js",
+                      "bytes":  29974,
+                      "sha256":  "f624f425f5b18f9418df76a2c93f3a22054dd038fdfa38150018058bf97f6b14",
+                      "mtime":  "2026-12-01 20:59:54"
+                  },
+                  {
+                      "path":  "payload/LICENSE",
+                      "bytes":  1228,
+                      "sha256":  "946edde765486ce45ceadd35434b14af3a6ad78054512408fc278b324403bb6c",
+                      "mtime":  "2026-12-01 21:48:58"
+                  },
+                  {
+                      "path":  "payload/locale/en.json",
+                      "bytes":  923,
+                      "sha256":  "473bd8ccc81964ba78df98c3d051169b7bb72db0ab4d8927e2d736225d1a722d",
+                      "mtime":  "2026-12-01 20:48:34"
+                  },
+                  {
+                      "path":  "payload/locale/zh.json",
+                      "bytes":  817,
+                      "sha256":  "46a9d2c998a9f470ab94e08aa0274d5622baba8bfd7b7736b8d418a9f954a466",
+                      "mtime":  "2026-12-01 20:48:34"
+                  },
+                  {
+                      "path":  "payload/package.json",
+                      "bytes":  587,
+                      "sha256":  "4c31c8164467ea9e722d8c5a70ccabdfce60a0d42fa987198ce9143a11697379",
+                      "mtime":  "2026-12-01 22:25:08"
+                  },
+                  {
+                      "path":  "payload/perl.js",
+                      "bytes":  17796,
+                      "sha256":  "8f0bf1888ad714adb8d6a4d99d7084e508018d7693dbee6422a62597c2a9de6e",
+                      "mtime":  "2026-12-01 20:50:50"
+                  },
+                  {
+                      "path":  "payload/plans.js",
+                      "bytes":  7071,
+                      "sha256":  "3bfa5eb0f8195d2b3146dedadaff6bf59e3eb08be7e58076da75aaf268f3592d",
+                      "mtime":  "2026-12-01 21:45:42"
+                  },
+                  {
+                      "path":  "payload/README.en.md",
+                      "bytes":  9601,
+                      "sha256":  "291ad3235461bd09185ddddc503a0909f07050e6125c831efb093898a7f522ba",
+                      "mtime":  "2026-12-06 12:01:27"
+                  },
+                  {
+                      "path":  "payload/README.md",
+                      "bytes":  9233,
+                      "sha256":  "eb6d7ecf7a6508238e75423e5354b5dbb1416c5e294791894cdba199a2c16acb",
+                      "mtime":  "2026-12-06 12:01:17"
+                  },
+                  {
+                      "path":  "payload/research.js",
+                      "bytes":  4815,
+                      "sha256":  "e0710bc8ae88a61a49c99972ea47ec850480747942a1f34e9475900c58ae2352",
+                      "mtime":  "2026-12-01 20:37:34"
+                  },
+                  {
+                      "path":  "payload/science.js",
+                      "bytes":  47546,
+                      "sha256":  "79811c23fc0316c31af977cc22706031d7ae93206aba71ef8b22464cf136a0b1",
+                      "mtime":  "2026-11-23 12:45:22"
+                  },
+                  {
+                      "path":  "payload/scripts/package.ps1",
+                      "bytes":  1782,
+                      "sha256":  "767aeae6811caaa996d0ce4c81dad9a1cd2890f7a4a0cfce0036f4f9e17f91fc",
+                      "mtime":  "2026-12-01 22:01:18"
+                  },
+                  {
+                      "path":  "payload/scripts/package.py",
+                      "bytes":  2213,
+                      "sha256":  "927937f6dcb4e3771f67f5a9fd5d64da1ba23a7996247947a50ac44101d7c423",
+                      "mtime":  "2026-12-01 22:07:24"
+                  },
+                  {
+                      "path":  "payload/structure.js",
+                      "bytes":  28943,
+                      "sha256":  "b21f9aebba2e929cf3b587f24b6395da41358faab8b9e5cd65fc2660fe0605ed",
+                      "mtime":  "2026-12-01 20:53:32"
+                  },
+                  {
+                      "path":  "payload/test/harness.mjs",
+                      "bytes":  8356,
+                      "sha256":  "ecc1aaa95262037512ae3cac0ed8cc38e1cb14a48afdb2fc07102404d84c2f4f",
+                      "mtime":  "2026-12-01 22:14:58"
+                  },
+                  {
+                      "path":  "payload/test/stub/MaterialsScript.pm",
+                      "bytes":  655,
+                      "sha256":  "a242d36cb781afc379ac3c7f18ecfdc596fece6d0cf5376bc7d4a32f406592b2",
+                      "mtime":  "2026-12-01 20:40:10"
+                  },
+                  {
+                      "path":  "ms-workbench-20261206-120202.zip",
+                      "bytes":  122366,
+                      "sha256":  "12cb3ed9ec598ceed0506ac30eed9b93286a4ade327fdbcc642d47ac358ee278",
+                      "mtime":  "2026-12-06 12:02:02"
+                  }
+              ]
+}

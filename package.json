@@ -1,0 +1,27 @@
+{
+  "name": "@local/ms-workbench",
+  "version": "2.0.3",
+  "private": true,
+  "type": "module",
+  "description": "方案优先：CIF/XSD + 意图 -> 可核对的计算方案 -> 用户确认 -> Materials Studio 2023 Perl；含只读看板与结果科学性审计",
+  "keywords": [
+    "dsh",
+    "deepseek-harness",
+    "materials-studio",
+    "castep",
+    "cif",
+    "xsd",
+    "materials-science"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "exports": {
+    ".": "./index.js"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}

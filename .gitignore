@@ -1,0 +1,22 @@
+# 本机私有配置：workspace / 生成的方案 / 测试产物
+config.local.json
+ms_jobs/
+dist/
+test/.tmp/
+test/.tmp2/
+
+# Node
+node_modules/
+npm-debug.log*
+pnpm-debug.log*
+
+# Python / 编辑器 / 系统
+__pycache__/
+*.pyc
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# 运行日志
+*.log

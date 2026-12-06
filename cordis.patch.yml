@@ -1,0 +1,10 @@
+# 可移植的默认配置：不写死任何本机路径。
+# workspace 由（优先级从高到低）决定：
+#   1) 环境变量 MSWB_WORKSPACE
+#   2) 本文件的 config.workspace
+#   3) 插件目录下的 config.local.json
+#   4) DSH 的工作目录
+# 大多数机器只需要把结构文件用绝对路径传给工具，或建 config.local.json。
+- insert:
+    - id: ms-workbench
+      name: '@local/ms-workbench'

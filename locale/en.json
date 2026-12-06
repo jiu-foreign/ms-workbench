@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "title": "MS workbench (plan-first)",
+    "description": "Give it a CIF/XSD plus one sentence of intent: it proposes a reviewable modeling/CASTEP plan (steps, supercell and concentration, substitution sites, parameters, risks, open questions) and, after your confirmation, generates a MaterialsScript Perl ready for Materials Studio 2023. The read-only dashboard and scientific audit are still included."
+  },
+  "tool": {
+    "structure": "Parse CIF/XSD: cell, formula, density, substitutable elements and site classes",
+    "plan": "Produce a calculation plan (review before generating a script)",
+    "script": "Generate MaterialsScript Perl after the plan is approved",
+    "plan_list": "List saved plans",
+    "status": "Read the workbench snapshot (with science summary)",
+    "read": "Read one text file under ms_jobs",
+    "science": "Audit whether a calculation result is physically usable"
+  }
+}
